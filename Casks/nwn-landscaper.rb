@@ -1,6 +1,6 @@
 cask "nwn-landscaper" do
-  version "0.7.3"
-  sha256 "0e11733f64c04705211105fbb985f7b8ea8edaabbb864116236bfec346b31566"
+  version "0.8.3"
+  sha256 "7e93bcbb1f7952b4718c56221761d3b7c790db1b8273203100f640debf89068e"
 
   url "https://github.com/plenarius/nwn-landscaper/releases/download/v#{version}/nwn-landscaper-#{version}-macos-universal.dmg"
   name "NWN Landscaper"
@@ -12,6 +12,7 @@ cask "nwn-landscaper" do
     strategy :github_latest
   end
 
+  auto_updates true
   depends_on :macos
 
   app "NWN Landscaper.app"
