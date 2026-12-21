@@ -1,6 +1,6 @@
 cask "nwn-landscaper" do
-  version "0.28.0"
-  sha256 "c8de9ebee24549e5e0937e31d7859b772363118c2eb05808206e4f9767fdc28a"
+  version "0.28.1"
+  sha256 "0666207c52ed6203b8d3a62c24ef85d6c5ff71dd6c6bc32236ed2aae1f719f85"
 
   url "https://github.com/plenarius/nwn-landscaper/releases/download/v#{version}/nwn-landscaper-#{version}-macos-universal.dmg"
   name "NWN Landscaper"
